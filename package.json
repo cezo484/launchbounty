@@ -1,0 +1,1 @@
+{"description":"LaunchBounty — bug bounty baked into every Solana launch. Static demo showcase for tech.fun.","engines":{"node":">=18"},"name":"launchbounty","private":true,"scripts":{"start":"python3 -m http.server 8000","test":"node --test tests/launchbounty.test.js"},"version":"0.1.0"}
